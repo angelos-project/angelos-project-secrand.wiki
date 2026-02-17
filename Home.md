@@ -29,7 +29,7 @@ First of all does **secrand** offer three primitives for easy use: `SecureRandom
 
 As of now there are no officially published packages released to any maven repositories yet. This requires a user to download and internally publish the package in order to include it in a project on their own.
 
-1. Clone the repository into your favorite IDE, presumably Intellij IDEA.
+1. Clone the [repository](https://github.com/angelos-project/angelos-project-secrand.git) into your favorite IDE, presumably Intellij IDEA.
 2. Use the `wrapper` task from the Gradle tab to install the Gradle Wrapper.
 3. In a terminal window, first run `./gradlew clean build` and when finished publish by secondly running `./gradlew publishToMavenLocal`.
 
