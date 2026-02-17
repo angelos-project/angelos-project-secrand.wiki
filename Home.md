@@ -19,5 +19,5 @@ Setting the version number for the whole project at a repository level is done i
 values into hash-tables which then can be accessed within project configuration files in Kotlin DSL format.
 It is important to use the prescribed Java version, which is a major LTS version. In the same file all the libraries and plugins should be enumerated and used. 
 
-Currently Kotlin *1.9.25* is used with Java *17* as a standard setup for now. In `gradle/wrapper/gradle-wrapper.properties` the required Gradle version with download link i found. Consult Kotlin's [Kotlin's compatability](https://kotlinlang.org/docs/multiplatform/multiplatform-compatibility-guide.html#version-compatibility) for further information.
+Currently Kotlin *1.9.25* is used with Java *17* as a standard setup for now. In `gradle/wrapper/gradle-wrapper.properties` the required Gradle version with download link i found. Consult Kotlin's [compatability guide](https://kotlinlang.org/docs/multiplatform/multiplatform-compatibility-guide.html#version-compatibility) for further information.
 
