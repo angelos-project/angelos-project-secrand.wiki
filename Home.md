@@ -1,0 +1,14 @@
+Welcome to the angelos-project-secrand wiki!
+
+## Project File Structure
+
+Every project in the Organization should have the same elementary layout. It is a Gradle multi-project Kotlin/Multiplatform project setup.
+Technically it is only one subproject that is the real project to be published, the other subprojects are auxiliary to the main one.
+
+All subprojects are declared in the `settings.gradle.kts` file in the project root directory.
+
+* **`:library`**, is the main library that is to be published under the whole projects name, all necessary code and a basic test-suite is placed here. It follows the best layout possible for an organized Kotlin/Common project. Seldom are other build targets used except `commonMain`.
+
+* **`:jazzer`**, is a possible side auxiliary with the purpose to accommodate a setup for fuzzing. It uses a standard Java based library. Because it's not yet standard Kotlin fuzzing, the fuzzing tests are kept in a `jvmMain` build target. 
+
+* **`:benchmark`**, is an alternative side auxiliary for performing diverse benchmark tests on some functionality from the main library. Most code is hosted either in `commonMain` or `jvmMain` build targets.
