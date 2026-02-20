@@ -8,4 +8,6 @@ The first step is to check your build/runtime environment.
    * Kotlin version,
    * Android SDK version.
 2. Then check against the `gradle/wrapper/gradle-wrapper.properties` file that your environment has the right Gradle version installed.
-3. For [safety reasons](https://github.com/gradle/gradle/issues/25784) the project repositories do not ship the `gradle-wrapper.jar`, instead Use `curl` or `wget` to download it from, or from within Intellij IDEA use the *Tasks -> build setup -> wrapper* [task](https://www.jetbrains.com/help/idea/work-with-gradle-tasks.html#gradle_tasks) to install it properly for you 
+3. For [safety reasons](https://github.com/gradle/gradle/issues/25784) the project repositories do not ship the `gradle-wrapper.jar`, instead do the following of two:
+   * (on you own risk) run `curl -L --fail --show-error -o gradle/wrapper/gradle-wrapper.jar "https://raw.githubusercontent.com/gradle/gradle/v<X.Y.Z>/gradle/wrapper/gradle-wrapper.jar"`
+   * or, from within Intellij IDEA use the *Tasks -> build setup -> wrapper* [task](https://www.jetbrains.com/help/idea/work-with-gradle-tasks.html#gradle_tasks) to install it properly for you.
