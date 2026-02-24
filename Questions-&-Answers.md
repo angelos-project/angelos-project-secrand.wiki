@@ -16,6 +16,6 @@ The first step is to check your build/runtime environment.
 
 If your ANDROID_HOME is missing it is most likely because you just cloned the repository.
 
-1. Create a file in the downloaded project called `local.properties`
+1. Create a file in the downloaded project called `local.properties`. **Note**: do not add to Git.
 2. Then add the variable for android path:
    1. macOS -> `sdk.dir=/Users/<usrename>/Library/Android/sdk`
